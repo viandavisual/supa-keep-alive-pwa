@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T03:33:05.614Z",
+  "generatedAt": "2026-12-16T18:44:02.480Z",
   "projects": [
     {
       "id": "disturbing",
       "name": "Disturbing Stories App",
       "accountLabel": "SUPABASE · CUENTA A",
       "status": "ok",
-      "lastCheck": "2026-12-16T03:33:05.614Z",
+      "lastCheck": "2026-12-16T18:44:02.480Z",
       "httpStatus": 200,
       "message": "OK",
       "history": [
@@ -21,7 +21,7 @@
       "name": "Banda de la Cala App",
       "accountLabel": "SUPABASE · CUENTA B",
       "status": "ok",
-      "lastCheck": "2026-12-16T03:33:05.614Z",
+      "lastCheck": "2026-12-16T18:44:02.480Z",
       "httpStatus": 200,
       "message": "OK",
       "history": [
